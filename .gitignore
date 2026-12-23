@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dataset
+rice_dataset/
+dataset/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.DS_Store
+ 
+# Trained CNN model (kept locally)
+model/*.keras
